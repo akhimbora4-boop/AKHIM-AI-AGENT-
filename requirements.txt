@@ -1,0 +1,4 @@
+flet
+duckduckgo-search
+groq
+python-dotenv
